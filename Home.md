@@ -9,4 +9,4 @@
 ## QnA
 * **How do I navigate training on the README file?** - First, go through the materials in the General section as instructed. These will guide you through the general gist of how game development is done at the club. Once you have chosen your role, complete its section within the same file. 
 
-* **How do I request a change or improvement to this repository?** - Submit an issue with the relevant tag in the Issues tab. 
+* **How do I request a change or improvement to this repository?** - Submit an issue with the relevant issue type in the Issues tab. 
